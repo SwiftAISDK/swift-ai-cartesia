@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.1
+## 1.3.2
 
-- Align the provider request identity with @ai-sdk/cartesia 3.0.78 after comparing source, declarations and matching-release tests against 3.0.76. Offline validation passed: node Scripts/test-packages.mjs (56 packages, 3672 owning tests and 1760 compatibility tests), generation, tooling, isolation, and version selection. See Docs/Archive/WeeklyUpstreamAudit20261122.md for retained gaps. Paid provider calls were skipped.
-  Compatibility: Source-compatible request-header update.
+- Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/cartesia 3.0.78 to 3.0.80. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.
+  Compatibility: Source-compatible request identity refresh.
