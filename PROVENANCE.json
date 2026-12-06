@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-cartesia",
-  "version": "1.3.2",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.4.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/cartesia 3.0.78 to 3.0.80. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/cartesia 3.0.83.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-cartesia",
   "upstream": [
     {
       "name": "@ai-sdk/cartesia",
-      "reviewedVersion": "3.0.80",
+      "reviewedVersion": "3.0.83",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.cartesia`, `CartesiaProvider`, `CartesiaSpeechModel`, `CartesiaTranscriptionModel`, `CartesiaStreamingTranscriptionModel`, `Cartesia*Tests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.cartesia`, `CartesiaProvider`, `CartesiaSpeechModel`, `CartesiaTranscriptionModel`, `CartesiaStreamingTranscriptionModel`, `Cartesia*Tests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-I1kpHCi7A7pfPaccgGs+ZoARCwI9gxZkaQ5rx7HZc8/frEzo/Sh6R8Ueqao7UXHzgmazgcE2Af3W/a3/eJPsYA==",
-      "sourceRef": "npm:@ai-sdk/cartesia@3.0.80",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-zsZ+Xj22R186JbfT7qp+AV0sCqjlsnhrsn17Sju5zDCWPIuwGz3lmDZp1WNhbf6dTamafK2tWXLU7O44pJXuCA==",
+      "sourceRef": "npm:@ai-sdk/cartesia@3.0.83",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
@@ -40,7 +40,7 @@
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -59,7 +59,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Porting/map.json",
-      "sha256": "2c1d1a4c60d1fa433b9405f57253d8497cc64899bb30f166ee7ebf7f88f8fc0e"
+      "sha256": "667bd6200022b49475222c47433f47830343566972ab63646194655057aba371"
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/README.md",
@@ -71,7 +71,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Sources/SwiftAICartesia/CartesiaProvider.swift",
-      "sha256": "acdd47a9add0644155e0697607700fed3f398e6901d56514d03cb44f7fa49392"
+      "sha256": "ab3a79e4918f7735dbc80b133b6b1a4fa66e407c8e63cda3daacc23adc8dee49"
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Sources/SwiftAICartesia/CartesiaRealtimeModel.swift",
@@ -90,20 +90,24 @@
       "sha256": "706c7b2e21deeeccd1ced55c7593a6c7d46bcf52f17f68178ad41e63210c77c1"
     },
     {
+      "canonicalPath": "Packages/swift-ai-cartesia/Sources/SwiftAICartesia/PublishedModelCapabilities.swift",
+      "sha256": "2366bb6dd546aa952b7828e2ca9aa84353869d773ba75cbe6f59cd7e33b6fedd"
+    },
+    {
       "canonicalPath": "Packages/swift-ai-cartesia/Tests/SwiftAICartesiaTests/CartesiaProviderTests.swift",
       "sha256": "4dd542b1312ae41d6c6a0716b82416462225895c4efb636f8c2b20eac606d45c"
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Tests/SwiftAICartesiaTests/CartesiaSpeechModelTests.swift",
-      "sha256": "8ac85601a7450de82ebaef54f389c567bcc5f8f4ac8b3d7ff3c720f0aaaaac4d"
+      "sha256": "e18675e0d0a3fbf508fe84b430843bf345fc3bdaecda3e33e7eeceb84d459d19"
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Tests/SwiftAICartesiaTests/CartesiaStreamingTranscriptionModelTests.swift",
-      "sha256": "d87bcf7479834253a55df40915180ff71e4e238b2a20be0c646d7e3f8f576f89"
+      "sha256": "6cfbf5c742949490ba69560e2769ef6eb47cfa9f873c525e2e85117ffbfe1f9f"
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Tests/SwiftAICartesiaTests/CartesiaTranscriptionModelTests.swift",
-      "sha256": "406bf7add254121b4f42b719c2535b072f926d164e34005b6d94f8d6ee07f916"
+      "sha256": "550f368cce03c417612f6c47b375689ef2b1d62f3186a8aabc219c05ffcb2bb2"
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Tests/SwiftAICartesiaTests/CartesiaUpstreamParityTests.swift",
