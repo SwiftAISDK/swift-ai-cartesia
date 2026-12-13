@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-cartesia",
-  "version": "1.4.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.4.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -17,22 +17,22 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/cartesia 3.0.83.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/cartesia request identity to 3.0.87.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-cartesia",
   "upstream": [
     {
       "name": "@ai-sdk/cartesia",
-      "reviewedVersion": "3.0.83",
+      "reviewedVersion": "3.0.87",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.cartesia`, `CartesiaProvider`, `CartesiaSpeechModel`, `CartesiaTranscriptionModel`, `CartesiaStreamingTranscriptionModel`, `Cartesia*Tests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.cartesia`, `CartesiaProvider`, `CartesiaSpeechModel`, `CartesiaTranscriptionModel`, `CartesiaStreamingTranscriptionModel`, `Cartesia*Tests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-zsZ+Xj22R186JbfT7qp+AV0sCqjlsnhrsn17Sju5zDCWPIuwGz3lmDZp1WNhbf6dTamafK2tWXLU7O44pJXuCA==",
-      "sourceRef": "npm:@ai-sdk/cartesia@3.0.83",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-U1WAJNkqytbBC79aFk38WmVv7RBIxS1xbyscyXdyiF4uE+V0D5hco5Sgzw2yyDWonvaIDwunhOXo2SG4WgSrZw==",
+      "sourceRef": "npm:@ai-sdk/cartesia@3.0.87",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
@@ -40,7 +40,7 @@
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/cartesia request identity to 3.0.87."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -71,7 +71,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Sources/SwiftAICartesia/CartesiaProvider.swift",
-      "sha256": "ab3a79e4918f7735dbc80b133b6b1a4fa66e407c8e63cda3daacc23adc8dee49"
+      "sha256": "2adaeb5d8f7441f67d91e8c817627fc7a0b8a7a5cc069b147a0b0685745bb1a4"
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Sources/SwiftAICartesia/CartesiaRealtimeModel.swift",
@@ -91,7 +91,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Sources/SwiftAICartesia/PublishedModelCapabilities.swift",
-      "sha256": "2366bb6dd546aa952b7828e2ca9aa84353869d773ba75cbe6f59cd7e33b6fedd"
+      "sha256": "c858f545a76fcea93b1106aa464848116b56333cea1dbb196b70cf3b0014c2fa"
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Tests/SwiftAICartesiaTests/CartesiaProviderTests.swift",
@@ -99,15 +99,15 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Tests/SwiftAICartesiaTests/CartesiaSpeechModelTests.swift",
-      "sha256": "e18675e0d0a3fbf508fe84b430843bf345fc3bdaecda3e33e7eeceb84d459d19"
+      "sha256": "4e827fa7231032e9fac598dab698b27c55e6dcbc29b74817363f3630db6bb421"
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Tests/SwiftAICartesiaTests/CartesiaStreamingTranscriptionModelTests.swift",
-      "sha256": "6cfbf5c742949490ba69560e2769ef6eb47cfa9f873c525e2e85117ffbfe1f9f"
+      "sha256": "dcfb5ab08973336a5a1300966ee8b3558e3ab674a3fe6e25b99f0abb32ed02d8"
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Tests/SwiftAICartesiaTests/CartesiaTranscriptionModelTests.swift",
-      "sha256": "550f368cce03c417612f6c47b375689ef2b1d62f3186a8aabc219c05ffcb2bb2"
+      "sha256": "c29719501c34f331ea3b4a05e863144c36a1925d149f4956505f1b8f6316467f"
     },
     {
       "canonicalPath": "Packages/swift-ai-cartesia/Tests/SwiftAICartesiaTests/CartesiaUpstreamParityTests.swift",
