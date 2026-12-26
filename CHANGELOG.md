@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.4.1
+## 1.4.2
 
-- Refresh the @ai-sdk/cartesia request identity to 3.0.87.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Preserve realtime provider errors and report unsupported video input.
+  Compatibility: Requires SwiftAI core 2.0.0 for realtime event handling.
